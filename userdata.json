@@ -1,22 +1,14 @@
 [
     {
-        "device_id": "40464d5cf9a23c1d",
-        "username": "Alam786",
-        "password": "Password786",
-        "expirydate": "31-12-2028",
+        "device_id": "device123",
+        "key": "key12345",
+        "expirydate": "31-12-2025",
         "Allowoffline": true
     },
     {
         "device_id": "device456",
-        "username": "user2",
-        "password": "pass456",
+        "key": "key67890",
         "expirydate": "15-06-2025",
         "Allowoffline": false
-    },
-    {
-        "device_id": "device457",
-        "username": "Intezar0786",
-        "password": "user2",
-        "expirydate": "16-11-2028",
-        "Allowoffline": false
+    }
 ]
